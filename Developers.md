@@ -1,6 +1,6 @@
 Sqwack is boxed into Phar through [box](http://box-project.org/) command.
 
-## Install box as a phar executable
+## install box as a phar executable
 
 ````sh
 curl -LSs https://box-project.github.io/box2/installer.php | php
@@ -23,3 +23,23 @@ Search
 phar.readonly = Off
 ````
 and edit phar.readonly = Off ; remember to remove semi-column
+
+## install composer
+
+Install [composer](https://getcomposer.org/) as dependancy configuration tool.
+
+Help for installation is [here](https://getcomposer.org/download/)
+
+*on a mac, through homebrew*
+
+````sh
+brew install composer
+````
+
+## instantiate
+
+1. go into sqwack root dir
+2. run
+````sh
+composer update
+````
