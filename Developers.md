@@ -15,3 +15,11 @@ brew install box
 ## php configuration
 
 php.ini directive phar.readonly must be defined to 0
+
+Search 
+````ini
+[Phar]
+; http://php.net/phar.readonly
+phar.readonly = Off
+````
+and edit phar.readonly = Off ; remember to remove semi-column
