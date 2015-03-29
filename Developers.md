@@ -36,10 +36,11 @@ Help for installation is [here](https://getcomposer.org/download/)
 brew install composer
 ````
 
-## instantiate
+## build
 
 1. go into sqwack root dir
 2. run
 ````sh
 composer update
+box build
 ````
